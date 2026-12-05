@@ -29,9 +29,4 @@
   <img src="https://skillicons.dev/icons?i=linux,git,github,docker,cloudflare,cursor,claude,openai&theme=dark" alt="Tools"/>
 </p>
 
-## 📊 GitHub Stats
 
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=mfk-ayoub&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mfk-ayoub&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-</p>
