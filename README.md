@@ -17,11 +17,6 @@ I build AI-powered systems that connect large language models with real-world ap
 - 🌍 **Multilingual AI:** NLP and content moderation across Arabic, French, Darija and English.
 - ⚙️ **AI Backends:** Python, FastAPI, PostgreSQL, Redis, Docker and AWS Bedrock.
 
-## 💼 Experience
-
-**Software Engineer · [Collox.ma](https://collox.ma)** (May 2026 – present, part-time)
-Backend for Morocco's first verified student-housing marketplace (1,500+ users in four months), and an AI content-moderation microservice on **AWS Bedrock** (FastAPI, Redis, Pillow, 47 tests): 100% accuracy on text, 84% on images, zero false positives.
-
 ## 🚀 Projects
 
 | Project | What it is | Stack |
