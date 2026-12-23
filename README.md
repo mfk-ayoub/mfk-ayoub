@@ -17,6 +17,7 @@ I build AI-powered systems that connect large language models with real-world ap
 - 🌍 **Multilingual AI:** NLP and content moderation across Arabic, French, Darija and English.
 - ⚙️ **AI Backends:** Python, FastAPI, PostgreSQL, Redis, Docker and AWS Bedrock.
 
+
 ## 🚀 Projects
 
 | Project | What it is | Stack |
@@ -26,6 +27,20 @@ I build AI-powered systems that connect large language models with real-world ap
 | **[Inception](https://github.com/mfk-ayoub/inception)** | A full web stack, one service per container | Docker, Docker Compose, NGINX |
 | **[Webserv](https://github.com/mfk-ayoub/webserv)** | HTTP/1.1 server with non-blocking I/O and CGI | C++ |
 | **[Minishell](https://github.com/mfk-ayoub/minishell)** | Bash-like Unix shell (pipes, redirections, `&&` / `\|\|`) | C |
+
+### More from 1337 (42 Network)
+
+| Project | What it is | Stack |
+|---|---|---|
+| **[cub3D](https://github.com/mfk-ayoub/cub-3d-v1)** | First-person 3D maze with raycasting: textured walls, collision, mouse look | C, MiniLibX |
+| **[C++ Modules](https://github.com/mfk-ayoub/cpp-module)** | 38 exercises, from a first class to templates and the STL | C++98 |
+| **[Philosophers](https://github.com/mfk-ayoub/Philo-sophers-)** | The dining philosophers problem with threads, mutexes and a monitor that detects starvation | C, pthreads |
+| **[push_swap](https://github.com/mfk-ayoub/push_swap42)** | Sorts numbers with two stacks and a limited set of moves, in as few moves as possible | C |
+| **minitalk** ([C](https://github.com/mfk-ayoub/minitalk_42) · [Python](https://github.com/mfk-ayoub/minitalk-py)) | Client/server messaging over UNIX signals (`SIGUSR1` / `SIGUSR2`) | C, Python |
+| **[fract-ol](https://github.com/mfk-ayoub/fractol)** | Interactive fractal explorer | C, MiniLibX |
+| **[get_next_line](https://github.com/mfk-ayoub/get_next_line)** | Reads a file descriptor one line at a time | C |
+| **[ft_printf](https://github.com/mfk-ayoub/ft_printf-42)** | A re-implementation of `printf` | C |
+| **[libft](https://github.com/mfk-ayoub/42-libft)** | A re-implementation of standard C library functions | C |
 
 ## 🛠️ Tech Stack
 
